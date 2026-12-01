@@ -171,6 +171,30 @@
     .btn { flex: 1; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border); background: #fff; cursor: pointer; font-weight: 700; font-size: 13.5px; }
     .btn.primary { background: var(--mint-bg); border-color: var(--mint-bd); color: var(--mint-tx); }
     .btn:disabled { opacity: 0.45; cursor: default; }
+    .shot-btn {
+      width: 100%; margin-top: 8px; padding: 8px 12px; border-radius: 8px;
+      border: 1px solid var(--blue-bd); background: var(--blue-bg); color: #1e40af;
+      font-weight: 700; font-size: 13px; cursor: pointer;
+    }
+    .shot-btn:hover { background: #bae6fd; }
+
+    /* Lightbox Modal */
+    .modal {
+      display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.78);
+      z-index: 999; align-items: center; justify-content: center; padding: 24px;
+    }
+    .modal.open { display: flex; }
+    .modal-box {
+      background: #fff; border-radius: 14px; max-width: 920px; width: 100%;
+      padding: 18px; box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .modal-title { font-weight: 800; font-size: 16px; }
+    .modal-close {
+      background: var(--coral-bg); border: 1px solid var(--coral-bd); color: #991b1b;
+      border-radius: 8px; padding: 4px 12px; font-weight: 700; cursor: pointer;
+    }
+    .modal-box img { width: 100%; max-height: 74vh; object-fit: contain; border: 1px solid var(--border); border-radius: 8px; }
 
     .learn-list { list-style: none; padding: 0; margin: 0; font-size: 12.5px; }
     .learn-list li { display: flex; gap: 8px; margin-bottom: 6px; align-items: flex-start; color: #334155; }
@@ -259,12 +283,23 @@
           <button class="btn" id="btnBack" onclick="go(-1)">&larr; Back</button>
           <button class="btn primary" id="btnNext" onclick="go(1)">Next &rarr;</button>
         </div>
+        <button class="shot-btn" id="shotBtn" onclick="openShot()">&#128247; View Lab Screenshot</button>
       </div>
 
       <div class="card">
         <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:var(--muted);margin-bottom:8px;">Concept Checklist</div>
         <ul class="learn-list" id="learnList"></ul>
       </div>
+    </div>
+  </div>
+
+  <div class="modal" id="shotModal" onclick="if(event.target===this)closeShot()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <span class="modal-title" id="shotTitle">Lab Evidence</span>
+        <button class="modal-close" onclick="closeShot()">Close &times;</button>
+      </div>
+      <img id="shotImg" src="" alt="Lab Screenshot">
     </div>
   </div>
 
@@ -793,6 +828,28 @@
       "pfSense NAT, Default Deny, Suricata & WireGuard",
       "Centralized syslog dashboard & 28 tests"
     ];
+
+    const STEP_SHOTS = [
+      { src: "shots/step2_topology.png", title: "Step 1: Enterprise Topology (Before vs After Segmentation)" },
+      { src: "shots/step2_topology.png", title: "Step 2: Cisco Packet Tracer 6-VLAN Topology (R1-CORE + SW-CORE)" },
+      { src: "shots/step3_isolation_dns.png", title: "Step 3: Inter-Department Isolation & DNS Check on SALES-PC1" },
+      { src: "shots/step4_dmz_web.png", title: "Step 4: SALES-PC1 Opening http://server.zerotrust.local" },
+      { src: "shots/step5_dmz_blocked.png", title: "Step 5: DMZ-WEB-SERVER Blocked from Pinging Sales & Mgmt" },
+      { src: "shots/step2_topology.png", title: "Step 6: SW-CORE Switch Hardening Topology" },
+      { src: "shots/step7_mgmt_ssh.png", title: "Step 7: MGMT-PC1 Authenticating to R1-CORE# over SSH v2" },
+      { src: "shots/step8_pfsense_nat.png", title: "Step 8: pfSense NAT Port Forward (80/443 Only) & Edge Firewall" },
+      { src: "shots/step9_dashboard.png", title: "Step 9: Live Syslog Security Dashboard (http://127.0.0.1:8080)" }
+    ];
+
+    function openShot() {
+      const sh = STEP_SHOTS[cur];
+      document.getElementById("shotTitle").textContent = sh.title;
+      document.getElementById("shotImg").src = sh.src;
+      document.getElementById("shotModal").classList.add("open");
+    }
+    function closeShot() {
+      document.getElementById("shotModal").classList.remove("open");
+    }
 
     let cur = 0;
     let aclIdx = 0;
