@@ -225,10 +225,10 @@
 
   <div class="workspace">
     <div class="sidebar">
-      <div class="side-title">Concept &bull; 9 Steps</div>
+      <div class="side-title">Concept &bull; 12 Steps</div>
       <div id="navList"></div>
       <div class="side-footer">
-        <div>Progress: <strong id="progText">1 / 9</strong></div>
+        <div>Progress: <strong id="progText">1 / 12</strong></div>
         <div class="prog-bar"><div class="prog-fill" id="progFill" style="width:11%"></div></div>
         <div style="margin-top:8px;">Keys: <code>&larr;</code> <code>&rarr;</code> Step &bull; <code>V</code> Voice &bull; <code>R</code> Replay</div>
       </div>
@@ -825,8 +825,11 @@
       "DMZ-to-LAN containment (DMZ-IN)",
       "Switch hardening (VLAN 99/999, Port-Sec, DAI)",
       "SSH-only management from VLAN 50",
-      "pfSense NAT, Default Deny, Suricata & WireGuard",
-      "Centralized syslog dashboard & 28 tests"
+      "pfSense NAT Port Forward (80/443) + Default Deny",
+      "Suricata IDS on DMZ with ETOpen rules",
+      "WireGuard VPN restricted to Branch :80",
+      "Centralized syslog dashboard (UDP 5140)",
+      "28-case validation & honest limitations"
     ];
 
     const STEP_SHOTS = [
@@ -837,8 +840,11 @@
       { src: "shots/step5_dmz_blocked.png", title: "Step 5: DMZ-WEB-SERVER Blocked from Pinging Sales & Mgmt" },
       { src: "shots/step2_topology.png", title: "Step 6: SW-CORE Switch Hardening Topology" },
       { src: "shots/step7_mgmt_ssh.png", title: "Step 7: MGMT-PC1 Authenticating to R1-CORE# over SSH v2" },
-      { src: "shots/step8_pfsense_nat.png", title: "Step 8: pfSense NAT Port Forward (80/443 Only) & Edge Firewall" },
-      { src: "shots/step9_dashboard.png", title: "Step 9: Live Syslog Security Dashboard (http://127.0.0.1:8080)" }
+      { src: "shots/step8_pfsense_nat.png", title: "Step 8: pfSense NAT Port Forward (80/443 Only)" },
+      { src: "shots/step8_suricata.png", title: "Step 9: Suricata IDS Installed on pfSense-HQ" },
+      { src: "shots/step8_pfsense_lan.png", title: "Step 10: pfSense Firewall Rules & WireGuard Policy" },
+      { src: "shots/step9_dashboard.png", title: "Step 11: Live Syslog Security Dashboard (http://127.0.0.1:8080)" },
+      { src: "shots/step9_ps_blocked.png", title: "Step 12: PowerShell Port 22 Probe Blocked (TcpTestSucceeded: False)" }
     ];
 
     function openShot() {
