@@ -28,7 +28,6 @@ flowchart LR
 
 | Deliverable | Description | File |
 | :--- | :--- | :--- |
-| 📄 **Final Report (PDF)** | 16-page technical & architecture report | [`Zero_Trust_Segmented_Enterprise_Network_Final_Report_v5.pdf`](./Zero_Trust_Segmented_Enterprise_Network_Final_Report_v5.pdf) |
 | 📝 **Final Report (DOCX)** | Editable Word version of the final report | [`Zero_Trust_Segmented_Enterprise_Network_Final_Report_v5.docx`](./Zero_Trust_Segmented_Enterprise_Network_Final_Report_v5.docx) |
 | 🌐 **Interactive Presentation** | 12-step visual web presentation (Live on Vercel) | [zerotrustsegmentednetwork.vercel.app](https://zerotrustsegmentednetwork.vercel.app/) |
 | 🛠️ **Packet Tracer Topology** | Cisco Packet Tracer network simulation file | [`Zero_trust.pkt`](./Zero_trust.pkt) |
