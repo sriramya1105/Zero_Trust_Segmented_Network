@@ -748,71 +748,168 @@
         `
       },
       {
-        nav: "8. pfSense & VPN",
-        crumb: "08. Edge Security / Step 8 of 9",
-        title: "pfSense Edge Firewall, Suricata & WireGuard",
-        sub: "Stateful perimeter firewall, IDS sensor, and site-to-site VPN in VirtualBox.",
+        nav: "8. pfSense Edge & NAT",
+        crumb: "08. Edge Firewall / Step 8 of 12",
+        title: "pfSense-HQ Edge Firewall & NAT Port Forward",
+        sub: "Stateful perimeter firewall in VirtualBox exposing only ports 80 and 443 to DMZ.",
         zone: "VirtualBox", tool: "pfSense CE 2.9.2",
         metrics: [
+          { lbl: "WAN (em0)", val: "10.0.2.15 (NAT)", cls: "" },
+          { lbl: "LAN (em1)", val: "192.168.56.2", cls: "hi" },
           { lbl: "NAT Forward", val: "TCP 80 & 443", cls: "hi" },
-          { lbl: "DMZ / LAN", val: "Default Deny", cls: "hi" },
-          { lbl: "IDS Sensor", val: "Suricata (DMZ)", cls: "hi" },
-          { lbl: "VPN Tunnel", val: "WireGuard :51820", cls: "" }
+          { lbl: "DMZ / LAN", val: "Default Deny", cls: "hi" }
         ],
         cat: "Edge Firewall", catCls: "edge",
-        heading: "Stateful Edge Defense",
-        body: "In VirtualBox (separate from Packet Tracer), pfSense CE 2.9.2 acts as our edge firewall with WAN (NAT), LAN (Host-Only 192.168.56.2), and DMZ (192.168.60.1). We forwarded only ports 80/443, enabled logged Default Deny on DMZ/LAN, installed Suricata IDS on DMZ, and configured WireGuard.",
+        heading: "Stateful Edge Perimeter",
+        body: "Because Packet Tracer cannot run real firewalls, we deployed pfSense CE 2.9.2 in VirtualBox with 3 adapters: WAN (NAT), LAN (Host-Only 192.168.56.2), and DMZ (192.168.60.1). NAT Port Forwarding exposes only TCP 80 and 443 to DMZ, while LAN and DMZ enforce logged Default Deny rules.",
         say: [
-          "Packet Tracer cannot run real firewalls, so we deployed pfSense CE 2.9.2 in VirtualBox.",
-          "pfSense forwards only ports 80 and 443 to DMZ, and blocks everything else by default.",
-          "Suricata inspects DMZ traffic for attacks, and WireGuard connects our Branch Office."
+          "pfSense-HQ runs in VirtualBox (separate from Packet Tracer, so 192.168.60.1 never conflicts).",
+          "Only HTTP (80) and HTTPS (443) are forwarded from WAN to the DMZ web server.",
+          "Default allow-all rules on LAN were removed and replaced with logged Default Deny All."
         ],
-        callout: "Packet Tracer and VirtualBox are two separate lab networks, so both safely use 192.168.60.1 without conflicting.",
-        voice: "Step 8: pfSense Edge Firewall, Suricata IDS, and WireGuard. In VirtualBox, pfSense protects the perimeter, forwarding only ports 80 and 443 to the DMZ, blocking everything else by default, inspecting DMZ traffic with Suricata, and providing a WireGuard VPN endpoint.",
+        callout: "Packet Tracer and VirtualBox are two separate lab networks—both safely use 192.168.60.1 without conflicting.",
+        voice: "Step 8: pfSense Edge Firewall and NAT. In VirtualBox, pfSense protects the perimeter, forwarding only ports 80 and 443 to the DMZ web server and blocking all other traffic by default with logging.",
         svg: `
           ${isoPC(45, 145, "WAN / Internet", "10.0.2.15 (NAT)", "#fff", "#64748b")}
           ${isoFirewall(320, 125, "pfSense-HQ", "NAT 80/443 | Default Deny")}
-          ${isoServer(590, 45, "DMZ_NET (em2)", "192.168.60.1 + Suricata", "#f3e8ff", "#9333ea")}
-          ${isoRouter(580, 215, "WireGuard VPN", "tun_wg0 10.99.0.1/30", "#e0f2fe", "#2563eb")}
+          ${isoServer(585, 60, "DMZ_NET (em2)", "192.168.60.1/24", "#f3e8ff", "#9333ea")}
+          ${isoPC(580, 220, "LAN (em1)", "192.168.56.2/24", "#e7f6ec", "#16a34a")}
           <path d="M 135 170 L 320 170" stroke="#16a34a" stroke-width="3.5" class="anim-flow"/>
           ${movingDot("M 135 170 L 320 170", "#16a34a", "1.4s")}
-          <path d="M 424 150 L 588 85" stroke="#9333ea" stroke-width="3.5" class="anim-flow"/>
-          ${movingDot("M 424 150 L 588 85", "#9333ea", "1.5s")}
-          <path d="M 424 188 L 578 242" stroke="#2563eb" stroke-width="3.5" class="anim-flow"/>
-          ${movingDot("M 424 188 L 578 242", "#2563eb", "1.6s")}
+          <path d="M 424 150 L 585 95" stroke="#9333ea" stroke-width="3.5" class="anim-flow"/>
+          ${movingDot("M 424 150 L 585 95", "#9333ea", "1.5s")}
+          <path d="M 424 190 L 580 245" stroke="#dc2626" stroke-width="3" stroke-dasharray="5 5"/>
+          <circle cx="502" cy="217" r="12" fill="#dc2626"/><text x="502" y="222" text-anchor="middle" fill="#fff" font-weight="800" font-size="12">X</text>
         `
       },
       {
-        nav: "9. Logging & Validation",
-        crumb: "09. Visibility / Step 9 of 9",
+        nav: "9. Suricata IDS",
+        crumb: "09. Intrusion Detection / Step 9 of 12",
+        title: "Suricata IDS at the DMZ Boundary",
+        sub: "Deep packet inspection on the DMZ interface using ETOpen threat rules.",
+        zone: "DMZ Sensor", tool: "Suricata IDS",
+        metrics: [
+          { lbl: "Package", val: "pfSense-suricata", cls: "hi" },
+          { lbl: "Interface", val: "DMZ (em2)", cls: "hi" },
+          { lbl: "Ruleset", val: "ETOpen Rules", cls: "hi" },
+          { lbl: "Alerting", val: "EVE JSON + Syslog", cls: "hi" }
+        ],
+        cat: "IDS Sensor", catCls: "edge",
+        heading: "Detecting Scans & Web Attacks",
+        body: "We installed the Suricata IDS package inside pfSense, downloaded ETOpen Emerging Threats rules (scan, web_server, and DoS categories), and attached it to the DMZ interface with EVE JSON and Syslog alerting enabled.",
+        say: [
+          "Firewall rules check ports and IPs; Suricata inspects inside the packet payload.",
+          "We enabled ETOpen rules on the DMZ interface to spot port scans and web attacks.",
+          "Suricata forwards alerts to syslog so they show up on our central dashboard."
+        ],
+        callout: "Even on allowed ports (80/443), Suricata watches for malicious payloads and scans.",
+        voice: "Step 9: Suricata IDS. Inside pfSense, we installed Suricata on the DMZ interface with Emerging Threats rules and syslog alerting to detect scans and web attacks.",
+        svg: `
+          ${isoPC(55, 145, "External Traffic", "HTTP / Scans", "#fef3c7", "#d97706")}
+          ${isoFirewall(315, 125, "Suricata on DMZ", "ETOpen Scan/Web/DoS")}
+          ${isoServer(585, 65, "DMZ Web Server", "192.168.60.10", "#e7f6ec", "#16a34a")}
+          ${isoServer(585, 215, "Syslog Alerts", "UDP 5140", "#e0f2fe", "#1b365d")}
+          <path d="M 145 170 L 315 170" stroke="#d97706" stroke-width="3.5" class="anim-flow"/>
+          ${movingDot("M 145 170 L 315 170", "#d97706", "1.4s")}
+          <path d="M 419 152 L 585 100" stroke="#16a34a" stroke-width="3" class="anim-flow"/>
+          <path d="M 419 188 L 585 245" stroke="#2563eb" stroke-width="3.5" class="anim-flow"/>
+          ${movingDot("M 419 188 L 585 245", "#2563eb", "1.4s")}
+        `
+      },
+      {
+        nav: "10. WireGuard VPN",
+        crumb: "10. Site-to-Site VPN / Step 10 of 12",
+        title: "WireGuard Site-to-Site VPN",
+        sub: "Encrypted tunnel to the simulated Branch Office restricted to specific host and port.",
+        zone: "10.99.0.0/30", tool: "WireGuard",
+        metrics: [
+          { lbl: "Tunnel", val: "tun_wg0 (:51820)", cls: "hi" },
+          { lbl: "HQ / Branch", val: "10.99.0.1 <-> .2", cls: "" },
+          { lbl: "Allowed Rule", val: "10.20.10.10:80", cls: "hi" },
+          { lbl: "Other Ports", val: "Default Deny", cls: "hi" }
+        ],
+        cat: "VPN Tunnel", catCls: "edge",
+        heading: "Least-Privilege Branch Tunnel",
+        body: "We installed WireGuard on pfSense-HQ and created tunnel tun_wg0 (10.99.0.1/30, UDP 51820) for the Branch Office subnet (10.20.10.0/24). WireGuard firewall rules permit only 10.20.10.10 to reach DMZ 192.168.60.10 on TCP port 80, followed by a logged Default Deny.",
+        say: [
+          "WireGuard creates an encrypted tunnel between HQ and the Branch Office.",
+          "Instead of giving the Branch access to everything, firewall rules allow ONLY 10.20.10.10 -> DMZ port 80.",
+          "Honest lab note: we configured it as a lab endpoint on pfSense-HQ without a second live branch VM."
+        ],
+        callout: "Even over an encrypted VPN, Zero Trust restricts the remote branch to a single host and port.",
+        voice: "Step 10: WireGuard Site-to-Site VPN. We configured tunnel tun_wg0 on pfSense-HQ for the branch office subnet, with firewall rules restricting the branch to DMZ port 80 only.",
+        svg: `
+          ${isoFirewall(75, 130, "pfSense-HQ", "tun_wg0: 10.99.0.1/30")}
+          ${isoRouter(335, 145, "WireGuard Tunnel", "UDP 51820 Encrypted", "#e0f2fe", "#2563eb")}
+          ${isoPC(585, 145, "Branch Office", "10.20.10.0/24", "#e0f2fe", "#2563eb")}
+          <path d="M 179 170 L 335 170" stroke="#2563eb" stroke-width="4" class="anim-flow"/>
+          <path d="M 425 170 L 585 170" stroke="#2563eb" stroke-width="4" class="anim-flow"/>
+          ${movingDot("M 179 170 L 585 170", "#2563eb", "1.7s")}
+          <text x="380" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">Allowed: 10.20.10.10 -> 192.168.60.10:80 ONLY</text>
+        `
+      },
+      {
+        nav: "11. Syslog Dashboard",
+        crumb: "11. Central Logging / Step 11 of 12",
         title: "Centralized Syslog & Live Dashboard",
-        sub: "Streaming pfSense and Suricata telemetry to a real-time security dashboard.",
+        sub: "Streaming pfSense and Suricata events over UDP 5140 to a live web UI.",
         zone: "UDP :5140", tool: "Syslog + Web UI",
         metrics: [
           { lbl: "Syslog Port", val: "UDP 5140", cls: "hi" },
+          { lbl: "Collector", val: "192.168.56.1", cls: "hi" },
           { lbl: "Dashboard", val: "127.0.0.1:8080", cls: "hi" },
-          { lbl: "Port 22 Probe", val: "Blocked", cls: "hi" },
-          { lbl: "Validation", val: "28 Test Cases", cls: "hi" }
+          { lbl: "Live Events", val: "20+ Captured", cls: "hi" }
         ],
         cat: "Visibility", catCls: "security",
-        heading: "Centralized Monitoring & Testing",
-        body: "pfSense Remote Logging sends all firewall, system, and Suricata events to our collector at 192.168.56.1:5140, displayed live at http://127.0.0.1:8080. Together with our 28 positive and negative test cases, this proves our Zero-Trust design works.",
+        heading: "Real-Time Security Visibility",
+        body: "pfSense Remote Logging sends all firewall, system, and Suricata events to our host collector (192.168.56.1:5140). Our Python syslog collector writes raw events to pfsense_events.log and renders a live dashboard at http://127.0.0.1:8080.",
         say: [
-          "pfSense sends all logs over UDP port 5140 to our live security dashboard.",
-          "When we probed pfSense port 22 from PowerShell, it was blocked (TcpTestSucceeded: False).",
-          "All 28 test cases and honest limitations are documented in our final report."
+          "All pfSense and Suricata logs are forwarded centrally over UDP port 5140.",
+          "Our Python dashboard displays live event counts, blocked sources, and raw logs.",
+          "We also included an ELK Stack docker-compose.yml in the repository."
         ],
-        callout: "Zero Trust requires continuous visibility—blocked attempts and IDS alerts are logged centrally in real time.",
-        voice: "Step 9: Centralized Logging and Validation. pfSense sends all security logs over UDP port 5140 to our live dashboard, and our 28 test cases confirm that allowed services work and unauthorized probes are blocked.",
+        callout: "Centralized logging ensures no attacker can hide—every blocked probe is recorded outside the firewall.",
+        voice: "Step 11: Centralized Syslog and Live Dashboard. pfSense forwards all logs over UDP port 5140 to our Python collector and live web dashboard, capturing over twenty real events.",
         svg: `
-          ${isoPC(65, 145, "Probe / Attacker", "Port 22 Blocked", "#fee2e2", "#dc2626")}
-          ${isoFirewall(320, 130, "pfSense-HQ", "192.168.56.2")}
-          ${isoServer(585, 125, "Syslog Dashboard", "UDP 5140 -> :8080", "#e0f2fe", "#1b365d")}
+          ${isoFirewall(85, 130, "pfSense-HQ", "Remote Syslog ON")}
+          ${isoServer(340, 125, "UDP :5140 Receiver", "pfsense_events.log", "#fef3c7", "#d97706")}
+          ${isoPC(585, 145, "Live Dashboard", "127.0.0.1:8080", "#e7f6ec", "#16a34a")}
+          <path d="M 189 170 L 340 170" stroke="#d97706" stroke-width="4" class="anim-flow"/>
+          ${movingDot("M 189 170 L 340 170", "#d97706", "1.4s")}
+          <path d="M 412 170 L 585 170" stroke="#16a34a" stroke-width="4" class="anim-flow"/>
+          ${movingDot("M 412 170 L 585 170", "#16a34a", "1.4s")}
+        `
+      },
+      {
+        nav: "12. Validation & Limits",
+        crumb: "12. Verification / Step 12 of 12",
+        title: "28-Case Validation & Honest Limitations",
+        sub: "Proving positive/negative rules work, plus transparent limitations and ethics.",
+        zone: "28 Test Cases", tool: "Final Report",
+        metrics: [
+          { lbl: "Test Cases", val: "28 Documented", cls: "hi" },
+          { lbl: "Port 22 Probe", val: "Blocked (False)", cls: "hi" },
+          { lbl: "Lab Scope", val: "100% Isolated", cls: "hi" },
+          { lbl: "Report", val: "16 Pages (PDF)", cls: "hi" }
+        ],
+        cat: "Validation", catCls: "security",
+        heading: "Testing, Limitations & Ethics",
+        body: "We verified 28 positive and negative test cases (including blocking a PowerShell port 22 probe to pfSense). We also honestly documented lab limitations: trailing permits in 4 Packet Tracer ACLs, 1024-bit RSA, static IPs with DAI, and single-VM WireGuard.",
+        say: [
+          "We tested both positive (web, DNS, Mgmt SSH) and negative (inter-VLAN, DMZ->LAN, port 22) cases.",
+          "We clearly separated live traffic tests ('Pass') from config checks ('Config Verified').",
+          "All tests ran strictly inside our isolated lab—never on campus or production networks."
+        ],
+        callout: "Knowing and explaining your system's limitations honestly is just as important as showing what works.",
+        voice: "Step 12: Validation and Limitations. We documented 28 positive and negative test cases, verified that unauthorized probes are blocked, and honestly recorded our lab limitations and ethical scope.",
+        svg: `
+          ${isoPC(65, 145, "PowerShell Probe", "Port 22 -> Blocked", "#fee2e2", "#dc2626")}
+          ${isoFirewall(320, 130, "pfSense + R1-CORE", "28 Test Cases")}
+          ${isoServer(585, 125, "16-Page Report", "Pass + Config Verified", "#e7f6ec", "#16a34a")}
           <path d="M 155 170 L 320 170" stroke="#dc2626" stroke-width="3" stroke-dasharray="5 5"/>
           <circle cx="237" cy="170" r="13" fill="#dc2626"/><text x="237" y="175" text-anchor="middle" fill="#fff" font-weight="800">X</text>
           <path d="M 424 170 L 585 170" stroke="#16a34a" stroke-width="4" class="anim-flow"/>
           ${movingDot("M 424 170 L 585 170", "#16a34a", "1.3s")}
-          <text x="504" y="157" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Live Logs</text>
         `
       }
     ];
