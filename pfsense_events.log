@@ -1,0 +1,464 @@
+[2026-11-29 21:32:59] [system] [info] <78>Nov 29 16:03:00 /usr/sbin/cron[52331]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:33:59] [system] [info] <78>Nov 29 16:04:00 /usr/sbin/cron[62297]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:34:00] [system] [info] <30>Nov 29 16:04:00 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:34:59] [ids-alert] [ALERT] <78>Nov 29 16:05:00 /usr/sbin/cron[74068]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-11-29 21:34:59] [system] [info] <78>Nov 29 16:05:00 /usr/sbin/cron[74195]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:34:59] [system] [info] <78>Nov 29 16:05:00 /usr/sbin/cron[74221]: (root) CMD (/usr/libexec/atrun)
+[2026-11-29 21:36:59] [system] [info] <78>Nov 29 16:07:00 /usr/sbin/cron[94307]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:37:59] [system] [info] <78>Nov 29 16:08:00 /usr/sbin/cron[6101]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:38:06] [system] [info] <30>Nov 29 16:08:06 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:38:59] [system] [info] <78>Nov 29 16:09:00 /usr/sbin/cron[16583]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:39:59] [ids-alert] [ALERT] <78>Nov 29 16:10:00 /usr/sbin/cron[26506]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-11-29 21:39:59] [system] [info] <78>Nov 29 16:10:00 /usr/sbin/cron[26831]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:40:01] [system] [info] <30>Nov 29 16:10:01 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:40:59] [system] [info] <78>Nov 29 16:11:00 /usr/sbin/cron[38308]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:41:59] [system] [info] <78>Nov 29 16:12:00 /usr/sbin/cron[50746]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:42:11] [system] [info] <30>Nov 29 16:12:11 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:42:59] [system] [info] <78>Nov 29 16:13:00 /usr/sbin/cron[62449]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:43:59] [system] [info] <78>Nov 29 16:14:00 /usr/sbin/cron[73782]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:44:03] [system] [info] <30>Nov 29 16:14:03 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:44:59] [ids-alert] [ALERT] <78>Nov 29 16:15:00 /usr/sbin/cron[85203]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-11-29 21:44:59] [system] [info] <78>Nov 29 16:15:00 /usr/sbin/cron[85579]: (root) CMD (/usr/libexec/atrun)
+[2026-11-29 21:45:51] [system] [info] <30>Nov 29 16:15:52 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:45:59] [system] [info] <78>Nov 29 16:16:00 /usr/sbin/cron[96666]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:46:59] [system] [info] <78>Nov 29 16:17:00 /usr/sbin/cron[8298]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:47:47] [system] [info] <30>Nov 29 16:17:47 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:47:59] [system] [info] <78>Nov 29 16:18:00 /usr/sbin/cron[18743]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:48:59] [system] [info] <78>Nov 29 16:19:00 /usr/sbin/cron[29776]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:49:46] [system] [info] <30>Nov 29 16:19:46 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:49:59] [system] [info] <78>Nov 29 16:20:00 /usr/sbin/cron[41655]: (root) CMD (/usr/libexec/atrun)
+[2026-11-29 21:49:59] [ids-alert] [ALERT] <78>Nov 29 16:20:00 /usr/sbin/cron[41404]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-11-29 21:50:59] [system] [info] <78>Nov 29 16:21:00 /usr/sbin/cron[53114]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:51:38] [system] [info] <30>Nov 29 16:21:38 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:51:59] [system] [info] <78>Nov 29 16:22:00 /usr/sbin/cron[62797]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:53:49] [system] [info] <30>Nov 29 16:23:49 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:53:59] [system] [info] <78>Nov 29 16:24:00 /usr/sbin/cron[84466]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:54:59] [ids-alert] [ALERT] <78>Nov 29 16:25:00 /usr/sbin/cron[96204]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-11-29 21:54:59] [system] [info] <78>Nov 29 16:25:00 /usr/sbin/cron[96305]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:55:56] [system] [info] <30>Nov 29 16:25:56 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:55:59] [system] [info] <78>Nov 29 16:26:00 /usr/sbin/cron[7692]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:56:59] [system] [info] <78>Nov 29 16:27:00 /usr/sbin/cron[20148]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:57:59] [system] [info] <78>Nov 29 16:28:00 /usr/sbin/cron[29452]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:58:00] [system] [info] <30>Nov 29 16:28:00 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:58:59] [system] [info] <78>Nov 29 16:29:00 /usr/sbin/cron[40458]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 21:59:59] [system] [info] <30>Nov 29 16:29:59 dhcp6c[26887]: Sending Solicit
+[2026-11-29 21:59:59] [system] [info] <78>Nov 29 16:30:00 /usr/sbin/cron[51951]: (root) CMD (/usr/libexec/atrun)
+[2026-11-29 22:00:59] [system] [info] <78>Nov 29 16:31:00 /usr/sbin/cron[64402]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 22:01:59] [system] [info] <78>Nov 29 16:32:00 /usr/sbin/cron[74282]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 22:02:07] [system] [info] <30>Nov 29 16:32:07 dhcp6c[26887]: Sending Solicit
+[2026-11-29 22:02:59] [system] [info] <78>Nov 29 16:33:00 /usr/sbin/cron[85098]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 22:03:59] [system] [info] <78>Nov 29 16:34:00 /usr/sbin/cron[94963]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 22:04:17] [system] [info] <30>Nov 29 16:34:17 dhcp6c[26887]: Sending Solicit
+[2026-11-29 22:04:59] [system] [info] <78>Nov 29 16:35:00 /usr/sbin/cron[6660]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 22:04:59] [system] [info] <78>Nov 29 16:35:00 /usr/sbin/cron[6694]: (root) CMD (/usr/libexec/atrun)
+[2026-11-29 22:05:59] [system] [info] <78>Nov 29 16:36:00 /usr/sbin/cron[18549]: (root) CMD (/usr/sbin/newsyslog)
+[2026-11-29 22:06:27] [system] [info] <30>Nov 29 16:36:27 dhcp6c[26887]: Sending Solicit
+[2026-12-01 13:25:50] [system] [info] <30>Nov 29 17:12:49 unbound[38255]: [38255:0] info: service stopped (unbound 1.26.2).
+[2026-12-01 13:25:50] [system] [info] <30>Nov 29 17:12:49 rc.gateway_alarm[42268]: INFO [Gateway Monitoring] >>> Gateway alarm: WAN_DHCP (Addr:10.0.2.2 Alarm:down RTT:0ms RTTsd:0ms Loss:100%)
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:49 check_reload_status[513]: updating dyndns WAN_DHCP
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:49 check_reload_status[513]: Restarting IPsec tunnels
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:49 check_reload_status[513]: Restarting OpenVPN tunnels/interfaces
+[2026-12-01 13:25:50] [system] [info] <30>Nov 29 17:12:49 unbound[38255]: [38255:0] info: server stats for thread 0: 0 queries, 0 answers from cache, 0 recursions, 0 prefetch, 0 rejected by ip ratelimiting
+[2026-12-01 13:25:50] [system] [info] <30>Nov 29 17:12:49 unbound[38255]: [38255:0] info: server stats for thread 0: requestlist max 0 avg 0 exceeded 0 jostled 0
+[2026-12-01 13:25:50] [system] [info] <30>Nov 29 17:12:49 unbound[38255]: [38255:0] info: server stats for thread 1: 0 queries, 0 answers from cache, 0 recursions, 0 prefetch, 0 rejected by ip ratelimiting
+[2026-12-01 13:25:50] [system] [info] <30>Nov 29 17:12:49 unbound[38255]: [38255:0] info: server stats for thread 1: requestlist max 0 avg 0 exceeded 0 jostled 0
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:49 check_reload_status[513]: Reloading filter
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:49 check_reload_status[513]: Reloading filter
+[2026-12-01 13:25:50] [system] [info] <30>Nov 29 17:12:49 rc.gateway_alarm[42550]: INFO [Gateway Monitoring] >>> Gateway alarm: WAN_DHCP6 (Addr:fe80::2%em0 Alarm:down RTT:0ms RTTsd:0ms Loss:100%)
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:49 check_reload_status[513]: updating dyndns WAN_DHCP6
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:49 check_reload_status[513]: Restarting IPsec tunnels
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:49 check_reload_status[513]: Restarting OpenVPN tunnels/interfaces
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:50 check_reload_status[513]: Linkup starting em2
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:50 check_reload_status[513]: Linkup starting em0
+[2026-12-01 13:25:50] [system] [info] <6>Nov 29 17:12:50 kernel: em2: link state changed to UP
+[2026-12-01 13:25:50] [system] [info] <6>Nov 29 17:12:50 kernel: em0: link state changed to UP
+[2026-12-01 13:25:50] [system] [info] <6>Nov 29 17:12:50 kernel: em1: link state changed to UP
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:50 check_reload_status[513]: Linkup starting em1
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:50 php[10302]: NOTICE No default gateway available for inet, use the first one configured. 'WAN_DHCP'
+[2026-12-01 13:25:50] [system] [info] <13>Nov 29 17:12:50 php[10302]: NOTICE No default gateway available for inet6, use the first one configured. 'WAN_DHCP6'
+[2026-12-01 13:25:51] [system] [info] <13>Nov 29 17:12:51 php[441]: NOTICE No default gateway available for inet, use the first one configured. 'WAN_DHCP'
+[2026-12-01 13:25:51] [system] [info] <13>Nov 29 17:12:51 php[441]: NOTICE No default gateway available for inet6, use the first one configured. 'WAN_DHCP6'
+[2026-12-01 13:25:51] [system] [info] <13>Nov 29 17:12:51 php[10302]: NOTICE Hotplug event detected for DMZ (opt1) static IP address (4: 192.168.60.1)
+[2026-12-01 13:25:52] [system] [info] <13>Nov 29 17:12:51 php[10302]: NOTICE DEVD Ethernet attached event for opt1
+[2026-12-01 13:25:52] [system] [info] <13>Nov 29 17:12:51 php[10302]: NOTICE HOTPLUG: Triggering address refresh on opt1 (em2)
+[2026-12-01 13:25:52] [system] [info] <13>Nov 29 17:12:51 check_reload_status[513]: rc.newwanip starting em2
+[2026-12-01 13:25:52] [system] [info] <13>Nov 29 17:12:51 check_reload_status[513]: Reloading filter
+[2026-12-01 13:25:52] [system] [info] <13>Nov 29 17:12:52 php[3809]: NOTICE Hotplug event detected for LAN (lan) static IP address (4: 192.168.56.2)
+[2026-12-01 13:25:52] [system] [info] <13>Nov 29 17:12:52 check_reload_status[513]: rc.newwanip starting em1
+[2026-12-01 13:25:52] [system] [info] <13>Nov 29 17:12:52 php[3809]: NOTICE DEVD Ethernet attached event for lan
+[2026-12-01 13:25:52] [system] [info] <13>Nov 29 17:12:52 php[3809]: NOTICE HOTPLUG: Triggering address refresh on lan (em1)
+[2026-12-01 13:25:53] [system] [info] <102>Nov 29 17:12:52 ntpd[29279]: Deleting 3 em0, [10.0.2.15]:123, stats: received=523, sent=524, dropped=0, active_time=9582 secs
+[2026-12-01 13:25:53] [system] [info] <102>Nov 29 17:12:52 ntpd[29279]: 103.198.187.197 local addr 10.0.2.15 -> <null>
+[2026-12-01 13:25:53] [system] [info] <102>Nov 29 17:12:52 ntpd[29279]: 192.46.215.60 local addr 10.0.2.15 -> <null>
+[2026-12-01 13:25:53] [system] [info] <102>Nov 29 17:12:52 ntpd[29279]: 148.113.16.44 local addr 10.0.2.15 -> <null>
+[2026-12-01 13:25:53] [system] [info] <102>Nov 29 17:12:52 ntpd[29279]: 95.216.144.226 local addr 10.0.2.15 -> <null>
+[2026-12-01 13:25:53] [system] [info] <102>Nov 29 17:12:52 ntpd[29279]: Deleting 4 em0, [fd17:625c:f037:2:80b6:5266:b210:a8df]:123, stats: received=0, sent=1, dropped=0, active_time=9582 secs
+[2026-12-01 13:25:53] [system] [info] <14>Nov 29 17:12:53 php[10302]: INFO rc.newwanip: starting on em2.
+[2026-12-01 13:25:53] [system] [info] <14>Nov 29 17:12:53 php[10302]: INFO rc.newwanip: on (IP address: 192.168.60.1) (interface: DMZ[opt1]) (real interface: em2).
+[2026-12-01 13:25:53] [system] [info] <14>Nov 29 17:12:53 php[46942]: INFO rc.newwanip: starting on em1.
+[2026-12-01 13:25:53] [system] [info] <14>Nov 29 17:12:53 php[46942]: INFO rc.newwanip: on (IP address: 192.168.56.2) (interface: LAN[lan]) (real interface: em1).
+[2026-12-01 13:25:53] [system] [info] <13>Nov 29 17:12:53 php[10302]: NOTICE No default gateway available for inet, use the first one configured. 'WAN_DHCP'
+[2026-12-01 13:25:53] [system] [info] <13>Nov 29 17:12:53 php[10302]: NOTICE No default gateway available for inet6, use the first one configured. 'WAN_DHCP6'
+[2026-12-01 13:25:53] [system] [info] <13>Nov 29 17:12:53 php[46942]: NOTICE No default gateway available for inet, use the first one configured. 'WAN_DHCP'
+[2026-12-01 13:25:53] [system] [info] <13>Nov 29 17:12:53 php[46942]: NOTICE No default gateway available for inet6, use the first one configured. 'WAN_DHCP6'
+[2026-12-01 13:25:53] [system] [info] <13>Nov 29 17:12:53 php[46942]: NOTICE [Filter] IP Address has changed, killing states on former IP Address 0.0.0.0.
+[2026-12-01 13:25:58] [system] [info] <29>Nov 29 17:12:58 unbound[2233]: [2233:0] notice: init module 0: validator
+[2026-12-01 13:25:58] [system] [info] <29>Nov 29 17:12:58 unbound[2233]: [2233:0] notice: init module 1: iterator
+[2026-12-01 13:25:58] [system] [info] <30>Nov 29 17:12:58 unbound[2233]: [2233:0] info: start of service (unbound 1.26.2).
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 check_reload_status[513]: Reloading filter
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 php[441]: NOTICE Hotplug event detected for WAN (wan) dynamic IP address (4: dhcp, 6: dhcp6)
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 php[441]: NOTICE DEVD Ethernet attached event for wan
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 php[441]: NOTICE HOTPLUG: Configuring interface wan
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[5502]: NOTICE [DHCP Client] PREINIT
+[2026-12-01 13:25:58] [system] [info] <30>Nov 29 17:12:58 dhclient[4983]: DHCPREQUEST on em0 to 255.255.255.255 port 67
+[2026-12-01 13:25:58] [system] [info] <30>Nov 29 17:12:58 dhclient[4983]: DHCPACK from 10.0.2.2
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[7435]: NOTICE [DHCP Client] REBOOT
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[8579]: NOTICE [DHCP Client] Starting add_new_address()
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[9207]: NOTICE [DHCP Client] ifconfig em0 inet 10.0.2.15 netmask 255.255.255.0 broadcast 10.0.2.255
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[10417]: NOTICE [DHCP Client] New IP Address (em0): 10.0.2.15
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[11300]: NOTICE [DHCP Client] New Subnet Mask (em0): 255.255.255.0
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[11954]: NOTICE [DHCP Client] New Broadcast Address (em0): 10.0.2.255
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[12521]: NOTICE [DHCP Client] New Routers (em0): 10.0.2.2
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[13494]: NOTICE [DHCP Client] Adding new routes to interface: em0
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[14235]: NOTICE [DHCP Client] /sbin/route add -host "10.0.2.2" -iface "em0"
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[14933]: NOTICE [DHCP Client] /sbin/route add default "10.0.2.2"
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 dhclient[15874]: NOTICE [DHCP Client] Creating resolv.conf
+[2026-12-01 13:25:58] [system] [info] <13>Nov 29 17:12:58 check_reload_status[513]: rc.newwanip starting em0
+[2026-12-01 13:25:58] [system] [info] <30>Nov 29 17:12:58 dhclient[4983]: bound to 10.0.2.15 -- renewal in 43200 seconds.
+[2026-12-01 13:25:58] [system] [info] <14>Nov 29 17:12:58 php[441]: INFO calling interface_dhcpv6_configure.
+[2026-12-01 13:25:58] [system] [info] <14>Nov 29 17:12:58 php[441]: INFO Accept router advertisements on interface em0
+[2026-12-01 13:25:58] [system] [info] <27>Nov 29 17:12:58 dhcp6c[17348]: failed to open /usr/local/etc/dhcp6cctlkey: No such file or directory
+[2026-12-01 13:25:58] [system] [info] <29>Nov 29 17:12:58 dhcp6c[17348]: failed initialize control message authentication
+[2026-12-01 13:25:58] [system] [info] <29>Nov 29 17:12:58 dhcp6c[17348]: skip opening control port
+[2026-12-01 13:25:58] [system] [info] <14>Nov 29 17:12:58 php[441]: INFO Starting DHCP6 client for interfaces em0
+[2026-12-01 13:25:58] [system] [info] <14>Nov 29 17:12:58 php[441]: INFO Starting rtsold process on wan(em0)
+[2026-12-01 13:25:59] [system] [info] <30>Nov 29 17:12:59 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:25:59] [system] [info] <14>Nov 29 17:12:59 php[43896]: INFO rc.newwanip: starting on em0.
+[2026-12-01 13:25:59] [system] [info] <14>Nov 29 17:12:59 php[43896]: INFO rc.newwanip: on (IP address: 10.0.2.15) (interface: WAN[wan]) (real interface: em0).
+[2026-12-01 13:25:59] [system] [info] <29>Nov 29 17:12:59 unbound[2233]: [2233:0] notice: failed connection from 127.0.0.1 port 19996
+[2026-12-01 13:25:59] [system] [info] <27>Nov 29 17:12:59 unbound[2233]: [2233:0] error: remote control failed ssl crypto error:0A000412:SSL routines::ssl/tls alert bad certificate
+[2026-12-01 13:26:00] [system] [info] <78>Nov 29 17:13:00 /usr/sbin/cron[22606]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:26:00] [system] [info] <30>Nov 29 17:13:00 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:26:01] [system] [info] <102>Nov 29 17:13:00 ntpd[29279]: Listen normally on 13 em0 10.0.2.15:123
+[2026-12-01 13:26:01] [system] [info] <102>Nov 29 17:13:00 ntpd[29279]: 103.198.187.197 local addr <null> -> 10.0.2.15
+[2026-12-01 13:26:01] [system] [info] <102>Nov 29 17:13:00 ntpd[29279]: 192.46.215.60 local addr <null> -> 10.0.2.15
+[2026-12-01 13:26:01] [system] [info] <102>Nov 29 17:13:00 ntpd[29279]: 148.113.16.44 local addr <null> -> 10.0.2.15
+[2026-12-01 13:26:01] [system] [info] <102>Nov 29 17:13:00 ntpd[29279]: 95.216.144.226 local addr <null> -> 10.0.2.15
+[2026-12-01 13:26:01] [system] [info] <13>Nov 29 17:13:01 php[441]: NOTICE No default gateway available for inet, use the first one configured. 'WAN_DHCP'
+[2026-12-01 13:26:01] [system] [info] <13>Nov 29 17:13:01 php[441]: NOTICE No default gateway available for inet6, use the first one configured. 'WAN_DHCP6'
+[2026-12-01 13:26:01] [system] [info] <13>Nov 29 17:13:01 check_reload_status[513]: Restarting IPsec tunnels
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 unbound[2233]: [2233:0] info: service stopped (unbound 1.26.2).
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 unbound[2233]: [2233:0] info: server stats for thread 0: 0 queries, 0 answers from cache, 0 recursions, 0 prefetch, 0 rejected by ip ratelimiting
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 unbound[2233]: [2233:0] info: server stats for thread 0: requestlist max 0 avg 0 exceeded 0 jostled 0
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 unbound[2233]: [2233:0] info: server stats for thread 1: 0 queries, 0 answers from cache, 0 recursions, 0 prefetch, 0 rejected by ip ratelimiting
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 unbound[2233]: [2233:0] info: server stats for thread 1: requestlist max 0 avg 0 exceeded 0 jostled 0
+[2026-12-01 13:26:01] [system] [info] <12>Nov 29 17:13:01 dpinger[33967]: send_interval 500ms  loss_interval 2000ms  time_period 60000ms  report_interval 0ms  data_len 1  alert_interval 1000ms  latency_alarm 500ms  loss_alarm 20%  alarm_hold 10000ms  dest_addr 10.0.2.2  bind_addr 10.0.2.15  identifier "WAN_DHCP "
+[2026-12-01 13:26:01] [system] [info] <13>Nov 29 17:13:01 rtsold[35568]: NOTICE [DHCP Client] Received RA specifying route fe80::2 for interface wan(em0)
+[2026-12-01 13:26:01] [system] [info] <14>Nov 29 17:13:01 rtsold[36127]: INFO [DHCP Client] RTSOLD Lock in place - sending SIGHUP to dhcp6c
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 dhcp6c[17479]: restarting
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:26:01] [system] [info] <13>Nov 29 17:13:01 php[46942]: NOTICE The command '/usr/local/sbin/unbound -c /var/unbound/unbound.conf' returned exit code '1', the output was '[1795972381] unbound[37853:0] warning: setsockopt(..., SO_SNDBUF, ...) was not granted: No buffer space available [1795972381] unbound[37853:0] warning: s
+[2026-12-01 13:26:01] [system] [info] <29>Nov 29 17:13:01 unbound[38076]: [38076:0] notice: init module 0: validator
+[2026-12-01 13:26:01] [system] [info] <29>Nov 29 17:13:01 unbound[38076]: [38076:0] notice: init module 1: iterator
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 unbound[38076]: [38076:0] info: start of service (unbound 1.26.2).
+[2026-12-01 13:26:01] [system] [info] <14>Nov 29 17:13:01 php[10302]: INFO [OpenVPN] Resyncing OpenVPN instances for interface DMZ.
+[2026-12-01 13:26:01] [system] [info] <14>Nov 29 17:13:01 php[10302]: INFO Creating rrd update script
+[2026-12-01 13:26:01] [system] [info] <14>Nov 29 17:13:01 php[46942]: INFO [OpenVPN] Resyncing OpenVPN instances for interface LAN.
+[2026-12-01 13:26:01] [system] [info] <14>Nov 29 17:13:01 php[46942]: INFO Creating rrd update script
+[2026-12-01 13:26:01] [system] [info] <13>Nov 29 17:13:01 php[43896]: NOTICE No default gateway available for inet, use the first one configured. 'WAN_DHCP'
+[2026-12-01 13:26:01] [system] [info] <13>Nov 29 17:13:01 php[43896]: NOTICE No default gateway available for inet6, use the first one configured. 'WAN_DHCP6'
+[2026-12-01 13:26:01] [system] [info] <13>Nov 29 17:13:01 php[43896]: NOTICE [Filter] IP Address has changed, killing states on former IP Address 0.0.0.0.
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 unbound[38076]: [38076:0] info: service stopped (unbound 1.26.2).
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 unbound[38076]: [38076:0] info: server stats for thread 0: 0 queries, 0 answers from cache, 0 recursions, 0 prefetch, 0 rejected by ip ratelimiting
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 unbound[38076]: [38076:0] info: server stats for thread 0: requestlist max 0 avg 0 exceeded 0 jostled 0
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 unbound[38076]: [38076:0] info: server stats for thread 1: 0 queries, 0 answers from cache, 0 recursions, 0 prefetch, 0 rejected by ip ratelimiting
+[2026-12-01 13:26:01] [system] [info] <30>Nov 29 17:13:01 unbound[38076]: [38076:0] info: server stats for thread 1: requestlist max 0 avg 0 exceeded 0 jostled 0
+[2026-12-01 13:26:02] [system] [info] <30>Nov 29 17:13:02 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:26:03] [system] [info] <13>Nov 29 17:13:03 php[10302]: NOTICE pfSense package system has detected an IP change or dynamic WAN reconnection - 192.168.60.1 -> 192.168.60.1 - Restarting packages.
+[2026-12-01 13:26:03] [system] [info] <13>Nov 29 17:13:03 check_reload_status[513]: Starting packages
+[2026-12-01 13:26:03] [system] [info] <13>Nov 29 17:13:03 check_reload_status[513]: Reloading filter
+[2026-12-01 13:26:03] [system] [info] <13>Nov 29 17:13:03 php[46942]: NOTICE pfSense package system has detected an IP change or dynamic WAN reconnection - 0.0.0.0 -> 192.168.56.2 - Restarting packages.
+[2026-12-01 13:26:03] [system] [info] <13>Nov 29 17:13:03 check_reload_status[513]: Starting packages
+[2026-12-01 13:26:03] [system] [info] <13>Nov 29 17:13:03 check_reload_status[513]: Reloading filter
+[2026-12-01 13:26:04] [system] [info] <30>Nov 29 17:13:04 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:26:04] [system] [info] <14>Nov 29 17:13:04 php[442]: INFO Restarting/Starting all packages.
+[2026-12-01 13:26:04] [system] [info] <13>Nov 29 17:13:04 php[10302]: NOTICE Skipping STARTing packages process because previous/another instance is already running
+[2026-12-01 13:26:05] [system] [info] <102>Nov 29 17:13:04 ntpd[29279]: Listen normally on 14 em0 [fd17:625c:f037:2:80b6:5266:b210:a8df]:123
+[2026-12-01 13:26:05] [system] [info] <29>Nov 29 17:13:05 unbound[86390]: [86390:0] notice: init module 0: validator
+[2026-12-01 13:26:05] [system] [info] <29>Nov 29 17:13:05 unbound[86390]: [86390:0] notice: init module 1: iterator
+[2026-12-01 13:26:05] [system] [info] <30>Nov 29 17:13:05 unbound[86390]: [86390:0] info: start of service (unbound 1.26.2).
+[2026-12-01 13:26:05] [system] [info] <14>Nov 29 17:13:05 php[43896]: INFO [OpenVPN] Resyncing OpenVPN instances for interface WAN.
+[2026-12-01 13:26:05] [system] [info] <14>Nov 29 17:13:05 php[43896]: INFO Creating rrd update script
+[2026-12-01 13:26:06] [system] [info] <13>Nov 29 17:13:06 php[441]: NOTICE The command '/usr/local/sbin/unbound -c /var/unbound/unbound.conf' returned exit code '1', the output was '[1795972386] unbound[94458:0] warning: setsockopt(..., SO_SNDBUF, ...) was not granted: No buffer space available [1795972386] unbound[94458:0] warning: so-
+[2026-12-01 13:26:06] [system] [info] <13>Nov 29 17:13:06 check_reload_status[513]: updating dyndns wan
+[2026-12-01 13:26:06] [system] [info] <12>Nov 29 17:13:06 dpinger[33967]: exiting on signal 15
+[2026-12-01 13:26:07] [system] [info] <12>Nov 29 17:13:06 dpinger[99629]: send_interval 500ms  loss_interval 2000ms  time_period 60000ms  report_interval 0ms  data_len 1  alert_interval 1000ms  latency_alarm 500ms  loss_alarm 20%  alarm_hold 10000ms  dest_addr 10.0.2.2  bind_addr 10.0.2.15  identifier "WAN_DHCP "
+[2026-12-01 13:26:07] [system] [info] <12>Nov 29 17:13:06 dpinger[6]: send_interval 500ms  loss_interval 2000ms  time_period 60000ms  report_interval 0ms  data_len 1  alert_interval 1000ms  latency_alarm 500ms  loss_alarm 20%  alarm_hold 10000ms  dest_addr fe80::2%em0  bind_addr fe80::a00:27ff:fed9:b5af%em0  identifier "WAN_DHCP6 "
+[2026-12-01 13:26:07] [system] [info] <13>Nov 29 17:13:06 check_reload_status[513]: Reloading filter
+[2026-12-01 13:26:07] [system] [info] <13>Nov 29 17:13:07 check_reload_status[513]: Starting packages
+[2026-12-01 13:26:07] [system] [info] <13>Nov 29 17:13:07 php[43896]: NOTICE pfSense package system has detected an IP change or dynamic WAN reconnection - 0.0.0.0 -> 10.0.2.15 - Restarting packages.
+[2026-12-01 13:26:07] [system] [info] <13>Nov 29 17:13:07 check_reload_status[513]: Reloading filter
+[2026-12-01 13:26:07] [system] [info] <30>Nov 29 17:13:07 unbound[86390]: [86390:0] info: generate keytag query _ta-4f66-9728. NULL IN
+[2026-12-01 13:26:08] [system] [info] <30>Nov 29 17:13:08 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:26:08] [system] [info] <13>Nov 29 17:13:08 php[3809]: NOTICE Skipping STARTing packages process because previous/another instance is already running
+[2026-12-01 13:26:16] [system] [info] <30>Nov 29 17:13:16 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:26:33] [system] [info] <30>Nov 29 17:13:33 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:26:46] [system] [info] <174>Nov 29 17:13:46 nginx: 192.168.56.1 - - [29/Nov/2026:17:13:46 +0000] "GET / HTTP/2.0" 200 3907 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:26:46] [system] [info] <174>Nov 29 17:13:46 nginx: 192.168.56.1 - - [29/Nov/2026:17:13:46 +0000] "GET /vendor/bootstrap/css/bootstrap.min.css HTTP/2.0" 200 25180 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:26:46] [system] [info] <174>Nov 29 17:13:46 nginx: 192.168.56.1 - - [29/Nov/2026:17:13:46 +0000] "GET /css/login.css?v=1795112705 HTTP/2.0" 200 1096 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:26:46] [system] [info] <174>Nov 29 17:13:46 nginx: 192.168.56.1 - - [29/Nov/2026:17:13:46 +0000] "GET /csrf/csrf-magic.js HTTP/2.0" 200 7329 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:26:47] [system] [info] <171>Nov 29 17:13:46 nginx: 2026/11/29 17:13:46 [error] 33106#100181: send() failed (54: Connection reset by peer) while logging to syslog, server: unix:/var/run/log
+[2026-12-01 13:26:47] [system] [info] <174>Nov 29 17:13:46 nginx: 192.168.56.1 - - [29/Nov/2026:17:13:46 +0000] "GET /vendor/jquery/jquery-3.7.1.min.js?v=1795112705 HTTP/2.0" 200 87533 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:26:47] [system] [info] <174>Nov 29 17:13:46 nginx: 192.168.56.1 - - [29/Nov/2026:17:13:46 +0000] "GET /vendor/bootstrap/js/bootstrap.min.js?v=1795112705 HTTP/2.0" 200 39680 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:26:47] [system] [info] <174>Nov 29 17:13:46 nginx: 192.168.56.1 - - [29/Nov/2026:17:13:46 +0000] "GET /js/pfSense.js?v=1795112705 HTTP/2.0" 200 11657 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:26:47] [system] [info] <174>Nov 29 17:13:47 nginx: 192.168.56.1 - - [29/Nov/2026:17:13:47 +0000] "GET /css/logo.css HTTP/2.0" 200 106 "https://192.168.56.2/css/login.css?v=1795112705" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:26:52] [system] [info] <102>Nov 29 17:13:51 ntpd[29279]: Soliciting pool server 2a01:4f9:c010:1625::1
+[2026-12-01 13:27:00] [system] [info] <78>Nov 29 17:14:00 /usr/sbin/cron[35555]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:27:04] [system] [info] <30>Nov 29 17:14:04 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:27:59] [system] [info] <102>Nov 29 17:14:58 ntpd[29279]: Soliciting pool server 2001:678:8::123
+[2026-12-01 13:28:00] [ids-alert] [ALERT] <78>Nov 29 17:15:00 /usr/sbin/cron[46189]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 13:28:00] [system] [info] <78>Nov 29 17:15:00 /usr/sbin/cron[46350]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:28:08] [system] [info] <30>Nov 29 17:15:08 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:28:41] [system] [info] <32>Nov 29 17:15:41 php[46942]: /index.php: Successful login for user 'admin' from: 192.168.56.1 (Local Database)
+[2026-12-01 13:28:41] [system] [info] <174>Nov 29 17:15:41 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:41 +0000] "POST / HTTP/2.0" 302 0 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET / HTTP/2.0" 200 17110 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/font-awesome/css/all.min.css?v=1795112705 HTTP/2.0" 200 26947 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/sortable/sortable-theme-bootstrap.css?v=1795112705 HTTP/2.0" 200 768 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/jquery-treegrid/css/jquery.treegrid.css?v=1795112705 HTTP/2.0" 200 177 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /css/pfSense.css?v=1795112705 HTTP/2.0" 200 7063 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /csrf/csrf-magic.js HTTP/2.0" 304 0 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/jquery/jquery-3.7.1.min.js?v=1795112705 HTTP/2.0" 304 0 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/bootstrap/js/bootstrap.min.js?v=1795112705 HTTP/2.0" 304 0 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /js/pfSense.js?v=1795112705 HTTP/2.0" 304 0 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /js/pfSenseHelpers.js?v=1795112705 HTTP/2.0" 200 26915 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /js/polyfills.js?v=1795112705 HTTP/2.0" 200 1213 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/sortable/sortable.js?v=1795112705 HTTP/2.0" 200 8199 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/bootstrap/css/bootstrap.min.css HTTP/2.0" 304 0 "https://192.168.56.2/css/pfSense.css?v=1795112705" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /css/fonts/roboto.css HTTP/2.0" 200 314 "https://192.168.56.2/css/pfSense.css?v=1795112705" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/jquery-ui/jquery-ui-1.13.2.min.css HTTP/2.0" 200 9117 "https://192.168.56.2/css/pfSense.css?v=1795112705" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/5
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/jquery-ui/jquery-ui-1.13.2.min.js?v=1795112705 HTTP/2.0" 200 255084 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/jquery-treegrid/js/jquery.treegrid.min.js?v=1795112705 HTTP/2.0" 200 8883 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/js-cookie/js.cookie.js?v=1795112705 HTTP/2.0" 200 3712 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /manifest.json HTTP/2.0" 200 191 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:42] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /css/fonts/Roboto-Regular.woff2 HTTP/2.0" 200 61736 "https://192.168.56.2/css/fonts/roboto.css" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:43] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/font-awesome/webfonts/fa-solid-900.woff2 HTTP/2.0" 200 156496 "https://192.168.56.2/vendor/font-awesome/css/all.min.css?v=1795112705" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck
+[2026-12-01 13:28:43] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /css/fonts/Roboto-Medium.woff2 HTTP/2.0" 200 62212 "https://192.168.56.2/css/fonts/roboto.css" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:43] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /css/fonts/Roboto-Bold.woff2 HTTP/2.0" 200 61600 "https://192.168.56.2/css/fonts/roboto.css" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:43] [system] [info] <174>Nov 29 17:15:42 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:42 +0000] "GET /vendor/font-awesome/webfonts/fa-regular-400.woff2 HTTP/2.0" 200 25452 "https://192.168.56.2/vendor/font-awesome/css/all.min.css?v=1795112705" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+[2026-12-01 13:28:43] [system] [info] <174>Nov 29 17:15:43 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:43 +0000] "POST /widgets/widgets/disks.widget.php HTTP/2.0" 200 293 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:43] [system] [info] <174>Nov 29 17:15:43 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:43 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 200 977 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:43] [system] [info] <174>Nov 29 17:15:43 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:43 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:48] [system] [info] <174>Nov 29 17:15:48 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:48 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:53] [system] [info] <174>Nov 29 17:15:53 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:53 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:58] [system] [info] <174>Nov 29 17:15:58 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:58 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 200 977 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:28:58] [system] [info] <174>Nov 29 17:15:58 nginx: 192.168.56.1 - - [29/Nov/2026:17:15:58 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:00] [system] [info] <78>Nov 29 17:16:00 /usr/sbin/cron[26149]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:29:05] [system] [info] <174>Nov 29 17:16:05 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:05 +0000] "POST /getstats.php HTTP/2.0" 200 124 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:11] [system] [info] <174>Nov 29 17:16:11 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:11 +0000] "POST /getstats.php HTTP/2.0" 200 124 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:16] [system] [info] <174>Nov 29 17:16:16 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:16 +0000] "POST /widgets/widgets/system_information.widget.php HTTP/2.0" 200 187 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:18] [system] [info] <174>Nov 29 17:16:18 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:18 +0000] "POST /widgets/widgets/disks.widget.php HTTP/2.0" 200 293 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:18] [system] [info] <174>Nov 29 17:16:18 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:18 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 200 977 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:18] [system] [info] <174>Nov 29 17:16:18 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:18 +0000] "POST /getstats.php HTTP/2.0" 200 125 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:25] [system] [info] <174>Nov 29 17:16:25 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:25 +0000] "POST /getstats.php HTTP/2.0" 200 124 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:31] [system] [info] <174>Nov 29 17:16:31 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:31 +0000] "POST /getstats.php HTTP/2.0" 200 124 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:37] [system] [info] <174>Nov 29 17:16:37 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:37 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:37] [system] [info] <174>Nov 29 17:16:37 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:37 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 200 977 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:43] [system] [info] <174>Nov 29 17:16:43 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:43 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:49] [system] [info] <174>Nov 29 17:16:49 nginx: 192.168.56.1 - - [29/Nov/2026:17:16:49 +0000] "POST /getstats.php HTTP/2.0" 200 124 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:29:59] [system] [info] <30>Nov 29 17:16:59 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:30:00] [system] [info] <78>Nov 29 17:17:00 /usr/sbin/cron[94824]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:30:36] [system] [info] <30>Dec  1 08:00:37 unbound[86390]: [86390:0] info: generate keytag query _ta-4f66-9728. NULL IN
+[2026-12-01 13:30:41] [system] [info] <174>Dec  1 08:00:42 nginx: 192.168.56.1 - - [01/Dec/2026:08:00:42 +0000] "POST /widgets/widgets/disks.widget.php HTTP/2.0" 403 3758 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:30:41] [system] [info] <174>Dec  1 08:00:42 nginx: 192.168.56.1 - - [01/Dec/2026:08:00:42 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3762 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:30:41] [system] [info] <174>Dec  1 08:00:42 nginx: 192.168.56.1 - - [01/Dec/2026:08:00:42 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:30:47] [system] [info] <174>Dec  1 08:00:47 nginx: 192.168.56.1 - - [01/Dec/2026:08:00:47 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:30:54] [system] [info] <174>Dec  1 08:00:54 nginx: 192.168.56.1 - - [01/Dec/2026:08:00:54 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:30:59] [system] [info] <174>Dec  1 08:01:00 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:00 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3761 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:00] [system] [info] <174>Dec  1 08:01:00 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:00 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:07] [system] [info] <174>Dec  1 08:01:07 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:07 +0000] "POST /getstats.php HTTP/2.0" 200 120 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:13] [system] [info] <102>Dec  1 08:01:13 ntpd[29279]: Soliciting pool server 2a01:4f9:c010:c22::1
+[2026-12-01 13:31:13] [system] [info] <174>Dec  1 08:01:13 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:13 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:18] [system] [info] <174>Dec  1 08:01:19 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:19 +0000] "POST /widgets/widgets/disks.widget.php HTTP/2.0" 403 3758 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:18] [system] [info] <174>Dec  1 08:01:19 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:19 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3762 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:18] [system] [info] <174>Dec  1 08:01:19 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:19 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:25] [system] [info] <174>Dec  1 08:01:25 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:25 +0000] "POST /getstats.php HTTP/2.0" 200 121 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:31] [system] [info] <174>Dec  1 08:01:32 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:32 +0000] "POST /widgets/widgets/system_information.widget.php HTTP/2.0" 403 3772 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:32] [system] [info] <174>Dec  1 08:01:32 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:32 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:37] [system] [info] <174>Dec  1 08:01:38 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:38 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3762 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:37] [system] [info] <174>Dec  1 08:01:38 nginx: 192.168.56.1 - - [01/Dec/2026:08:01:38 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:31:59] [system] [info] <78>Dec  1 08:02:00 /usr/sbin/cron[64316]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:32:00] [system] [info] <30>Dec  1 08:02:01 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:32:53] [system] [info] <174>Dec  1 08:02:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:02:53 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:32:59] [system] [info] <78>Dec  1 08:03:00 /usr/sbin/cron[80053]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:33:05] [system] [info] <174>Dec  1 08:03:05 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:05 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:10] [system] [info] <174>Dec  1 08:03:11 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:11 +0000] "POST /widgets/widgets/disks.widget.php HTTP/2.0" 403 3757 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:10] [system] [info] <174>Dec  1 08:03:11 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:11 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3761 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:11] [system] [info] <174>Dec  1 08:03:11 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:11 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:18] [system] [info] <174>Dec  1 08:03:18 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:18 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:24] [system] [info] <174>Dec  1 08:03:24 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:24 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:29] [system] [info] <174>Dec  1 08:03:30 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:30 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3763 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:30] [system] [info] <174>Dec  1 08:03:30 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:30 +0000] "POST /getstats.php HTTP/2.0" 200 121 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:35] [system] [info] <174>Dec  1 08:03:36 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:36 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:41] [system] [info] <174>Dec  1 08:03:42 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:42 +0000] "POST /getstats.php HTTP/2.0" 200 121 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:47] [system] [info] <174>Dec  1 08:03:48 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:48 +0000] "POST /widgets/widgets/disks.widget.php HTTP/2.0" 403 3758 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:48] [system] [info] <174>Dec  1 08:03:48 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:48 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3763 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:48] [system] [info] <174>Dec  1 08:03:48 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:48 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:49] [system] [info] <30>Dec  1 08:03:49 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:33:55] [system] [info] <174>Dec  1 08:03:55 nginx: 192.168.56.1 - - [01/Dec/2026:08:03:55 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:33:59] [system] [info] <78>Dec  1 08:04:00 /usr/sbin/cron[38498]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:34:01] [system] [info] <174>Dec  1 08:04:01 nginx: 192.168.56.1 - - [01/Dec/2026:08:04:01 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:34:07] [system] [info] <174>Dec  1 08:04:08 nginx: 192.168.56.1 - - [01/Dec/2026:08:04:08 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3763 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:34:08] [system] [info] <174>Dec  1 08:04:08 nginx: 192.168.56.1 - - [01/Dec/2026:08:04:08 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:34:14] [system] [info] <174>Dec  1 08:04:14 nginx: 192.168.56.1 - - [01/Dec/2026:08:04:14 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:34:20] [system] [info] <174>Dec  1 08:04:20 nginx: 192.168.56.1 - - [01/Dec/2026:08:04:20 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:34:59] [ids-alert] [ALERT] <78>Dec  1 08:05:00 /usr/sbin/cron[67825]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 13:34:59] [system] [info] <78>Dec  1 08:05:00 /usr/sbin/cron[68044]: (root) CMD (/usr/libexec/atrun)
+[2026-12-01 13:34:59] [system] [info] <78>Dec  1 08:05:00 /usr/sbin/cron[68154]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:35:40] [system] [info] <30>Dec  1 08:05:40 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:35:59] [system] [info] <78>Dec  1 08:06:00 /usr/sbin/cron[80467]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:36:59] [system] [info] <78>Dec  1 08:07:00 /usr/sbin/cron[91317]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:37:38] [system] [info] <30>Dec  1 08:07:38 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:37:59] [system] [info] <78>Dec  1 08:08:00 /usr/sbin/cron[2520]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:38:52] [system] [info] <174>Dec  1 08:08:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:08:53 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3763 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:38:53] [system] [info] <174>Dec  1 08:08:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:08:53 +0000] "POST /widgets/widgets/disks.widget.php HTTP/2.0" 403 3758 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:38:53] [system] [info] <174>Dec  1 08:08:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:08:53 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:38:59] [system] [info] <78>Dec  1 08:09:00 /usr/sbin/cron[18251]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:39:36] [system] [info] <30>Dec  1 08:09:36 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:39:59] [ids-alert] [ALERT] <78>Dec  1 08:10:00 /usr/sbin/cron[28150]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 13:39:59] [system] [info] <78>Dec  1 08:10:00 /usr/sbin/cron[28531]: (root) CMD (/usr/libexec/atrun)
+[2026-12-01 13:40:59] [system] [info] <78>Dec  1 08:11:00 /usr/sbin/cron[39690]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:41:24] [system] [info] <30>Dec  1 08:11:25 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:41:59] [system] [info] <78>Dec  1 08:12:00 /usr/sbin/cron[49906]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:42:59] [system] [info] <78>Dec  1 08:13:00 /usr/sbin/cron[60621]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:43:24] [system] [info] <30>Dec  1 08:13:24 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:43:53] [system] [info] <174>Dec  1 08:13:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:13:53 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:43:59] [system] [info] <78>Dec  1 08:14:00 /usr/sbin/cron[76782]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:44:34] [system] [info] <174>Dec  1 08:14:34 nginx: 192.168.56.1 - - [01/Dec/2026:08:14:34 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:44:40] [system] [info] <174>Dec  1 08:14:41 nginx: 192.168.56.1 - - [01/Dec/2026:08:14:41 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3760 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:44:41] [system] [info] <174>Dec  1 08:14:41 nginx: 192.168.56.1 - - [01/Dec/2026:08:14:41 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:44:47] [system] [info] <174>Dec  1 08:14:48 nginx: 192.168.56.1 - - [01/Dec/2026:08:14:48 +0000] "POST /widgets/widgets/system_information.widget.php HTTP/2.0" 403 3773 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:44:48] [system] [info] <174>Dec  1 08:14:48 nginx: 192.168.56.1 - - [01/Dec/2026:08:14:48 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:44:55] [system] [info] <174>Dec  1 08:14:55 nginx: 192.168.56.1 - - [01/Dec/2026:08:14:55 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:44:59] [ids-alert] [ALERT] <78>Dec  1 08:15:00 /usr/sbin/cron[9952]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 13:45:00] [system] [info] <174>Dec  1 08:15:01 nginx: 192.168.56.1 - - [01/Dec/2026:08:15:01 +0000] "POST /widgets/widgets/disks.widget.php HTTP/2.0" 403 3760 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:45:00] [system] [info] <174>Dec  1 08:15:01 nginx: 192.168.56.1 - - [01/Dec/2026:08:15:01 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3764 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:45:01] [system] [info] <174>Dec  1 08:15:01 nginx: 192.168.56.1 - - [01/Dec/2026:08:15:01 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:45:08] [system] [info] <174>Dec  1 08:15:08 nginx: 192.168.56.1 - - [01/Dec/2026:08:15:08 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:45:12] [system] [info] <174>Dec  1 08:15:13 nginx: 192.168.56.1 - - [01/Dec/2026:08:15:13 +0000] "POST /getstats.php HTTP/2.0" 200 121 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:45:19] [system] [info] <174>Dec  1 08:15:20 nginx: 192.168.56.1 - - [01/Dec/2026:08:15:20 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3762 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:45:19] [system] [info] <174>Dec  1 08:15:20 nginx: 192.168.56.1 - - [01/Dec/2026:08:15:20 +0000] "POST /getstats.php HTTP/2.0" 200 120 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:45:22] [system] [info] <30>Dec  1 08:15:23 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:45:27] [system] [info] <174>Dec  1 08:15:27 nginx: 192.168.56.1 - - [01/Dec/2026:08:15:27 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:45:53] [system] [info] <174>Dec  1 08:15:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:15:53 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:45:59] [system] [info] <78>Dec  1 08:16:00 /usr/sbin/cron[51861]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:46:59] [system] [info] <78>Dec  1 08:17:00 /usr/sbin/cron[61805]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:47:11] [system] [info] <30>Dec  1 08:17:11 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:47:59] [system] [info] <78>Dec  1 08:18:00 /usr/sbin/cron[73029]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:48:59] [system] [info] <78>Dec  1 08:19:00 /usr/sbin/cron[83073]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:49:21] [system] [info] <30>Dec  1 08:19:21 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:49:59] [ids-alert] [ALERT] <78>Dec  1 08:20:00 /usr/sbin/cron[94399]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 13:49:59] [system] [info] <78>Dec  1 08:20:00 /usr/sbin/cron[94888]: (root) CMD (/usr/libexec/atrun)
+[2026-12-01 13:50:52] [system] [info] <174>Dec  1 08:20:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:20:53 +0000] "POST /widgets/widgets/disks.widget.php HTTP/2.0" 403 3758 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:50:52] [system] [info] <174>Dec  1 08:20:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:20:53 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3763 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:50:53] [system] [info] <174>Dec  1 08:20:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:20:53 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:50:59] [system] [info] <78>Dec  1 08:21:00 /usr/sbin/cron[11400]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:51:12] [system] [info] <30>Dec  1 08:21:13 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:51:59] [system] [info] <78>Dec  1 08:22:00 /usr/sbin/cron[21313]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:52:59] [system] [info] <78>Dec  1 08:23:00 /usr/sbin/cron[31042]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:53:22] [system] [info] <30>Dec  1 08:23:23 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:53:59] [system] [info] <78>Dec  1 08:24:00 /usr/sbin/cron[41592]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:54:59] [system] [info] <78>Dec  1 08:25:00 /usr/sbin/cron[52383]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:54:59] [system] [info] <78>Dec  1 08:25:00 /usr/sbin/cron[52764]: (root) CMD (/usr/libexec/atrun)
+[2026-12-01 13:55:31] [system] [info] <30>Dec  1 08:25:31 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:55:53] [system] [info] <174>Dec  1 08:25:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:25:53 +0000] "POST /getstats.php HTTP/2.0" 200 121 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 13:55:59] [system] [info] <78>Dec  1 08:26:00 /usr/sbin/cron[69327]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:56:59] [system] [info] <78>Dec  1 08:27:00 /usr/sbin/cron[80811]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:57:34] [system] [info] <30>Dec  1 08:27:34 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:57:59] [system] [info] <78>Dec  1 08:28:00 /usr/sbin/cron[90116]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:58:59] [system] [info] <78>Dec  1 08:29:00 /usr/sbin/cron[1274]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 13:59:43] [system] [info] <30>Dec  1 08:29:43 dhcp6c[17479]: Sending Solicit
+[2026-12-01 13:59:59] [system] [info] <78>Dec  1 08:30:00 /usr/sbin/cron[14114]: (root) CMD (/usr/libexec/atrun)
+[2026-12-01 13:59:59] [ids-alert] [ALERT] <78>Dec  1 08:30:00 /usr/sbin/cron[13773]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 14:00:53] [system] [info] <174>Dec  1 08:30:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:30:53 +0000] "POST /getstats.php HTTP/2.0" 200 121 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:00:59] [system] [info] <78>Dec  1 08:31:00 /usr/sbin/cron[30698]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:01:36] [system] [info] <30>Dec  1 08:31:37 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:18:45] [system] [info] <78>Dec  1 08:32:00 /usr/sbin/cron[41043]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:19:38] [system] [info] <102>Dec  1 08:32:53 ntpd[29279]: Soliciting pool server 14.139.60.103
+[2026-12-01 14:19:38] [system] [info] <102>Dec  1 08:32:54 ntpd[29279]: 14.139.60.103 local addr <null> -> 10.0.2.15
+[2026-12-01 14:19:39] [system] [info] <102>Dec  1 08:32:54 ntpd[29279]: Soliciting pool server 139.84.142.141
+[2026-12-01 14:19:39] [system] [info] <102>Dec  1 08:32:54 ntpd[29279]: 139.84.142.141 local addr <null> -> 10.0.2.15
+[2026-12-01 14:19:40] [system] [info] <102>Dec  1 08:32:55 ntpd[29279]: Soliciting pool server 130.210.57.71
+[2026-12-01 14:19:40] [system] [info] <102>Dec  1 08:32:55 ntpd[29279]: 130.210.57.71 local addr <null> -> 10.0.2.15
+[2026-12-01 14:19:41] [system] [info] <102>Dec  1 08:32:56 ntpd[29279]: Soliciting pool server 17.253.18.99
+[2026-12-01 14:19:41] [system] [info] <102>Dec  1 08:32:56 ntpd[29279]: 17.253.18.99 local addr <null> -> 10.0.2.15
+[2026-12-01 14:19:42] [system] [info] <102>Dec  1 08:32:57 ntpd[29279]: Soliciting pool server 2400:8904::f03c:92ff:fe80:f6f4
+[2026-12-01 14:19:44] [system] [info] <78>Dec  1 08:33:00 /usr/sbin/cron[50960]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:24:38] [system] [info] <174>Dec  1 08:33:29 nginx: 192.168.56.1 - - [01/Dec/2026:08:33:29 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3763 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:24:38] [system] [info] <30>Dec  1 08:33:29 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:24:38] [system] [info] <174>Dec  1 08:33:29 nginx: 192.168.56.1 - - [01/Dec/2026:08:33:29 +0000] "POST /getstats.php HTTP/2.0" 200 123 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:25:08] [system] [info] <78>Dec  1 08:34:00 /usr/sbin/cron[66202]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:25:15] [system] [info] <102>Dec  1 08:34:06 ntpd[29279]: Soliciting pool server 2a01:4f9:c010:c22::1
+[2026-12-01 14:26:08] [ids-alert] [ALERT] <78>Dec  1 08:35:00 /usr/sbin/cron[78389]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 14:26:08] [system] [info] <78>Dec  1 08:35:00 /usr/sbin/cron[78501]: (root) CMD (/usr/libexec/atrun)
+[2026-12-01 14:26:08] [system] [info] <78>Dec  1 08:35:00 /usr/sbin/cron[78433]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:26:22] [system] [info] <102>Dec  1 08:35:14 ntpd[29279]: Soliciting pool server 2402:1f00:8300:821::123
+[2026-12-01 14:26:27] [system] [info] <30>Dec  1 08:35:19 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:27:08] [system] [info] <78>Dec  1 08:36:00 /usr/sbin/cron[91122]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:27:31] [system] [info] <102>Dec  1 08:57:31 ntpd[29279]: Soliciting pool server 2401:c080:3000:2945:5400:4ff:fe69:f923
+[2026-12-01 14:28:27] [system] [info] <30>Dec  1 08:58:28 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:28:53] [system] [info] <174>Dec  1 08:58:53 nginx: 192.168.56.1 - - [01/Dec/2026:08:58:53 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:28:59] [system] [info] <78>Dec  1 08:59:00 /usr/sbin/cron[14811]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:29:59] [ids-alert] [ALERT] <78>Dec  1 09:00:00 /usr/sbin/cron[26014]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 14:30:35] [system] [info] <30>Dec  1 09:00:35 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:30:59] [system] [info] <78>Dec  1 09:01:00 /usr/sbin/cron[38323]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:31:59] [system] [info] <78>Dec  1 09:02:00 /usr/sbin/cron[48578]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:32:39] [system] [info] <30>Dec  1 09:02:40 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:32:59] [system] [info] <78>Dec  1 09:03:00 /usr/sbin/cron[59678]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:33:52] [system] [info] <174>Dec  1 09:03:53 nginx: 192.168.56.1 - - [01/Dec/2026:09:03:53 +0000] "POST /getstats.php HTTP/2.0" 200 121 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:33:59] [system] [info] <78>Dec  1 09:04:00 /usr/sbin/cron[73697]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:34:40] [system] [info] <30>Dec  1 09:04:41 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:34:59] [system] [info] <78>Dec  1 09:05:00 /usr/sbin/cron[84527]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:34:59] [system] [info] <78>Dec  1 09:05:00 /usr/sbin/cron[84824]: (root) CMD (/usr/libexec/atrun)
+[2026-12-01 14:35:59] [system] [info] <78>Dec  1 09:06:00 /usr/sbin/cron[94706]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:36:49] [system] [info] <30>Dec  1 09:06:50 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:36:59] [system] [info] <78>Dec  1 09:07:00 /usr/sbin/cron[5095]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:37:59] [system] [info] <78>Dec  1 09:08:00 /usr/sbin/cron[15408]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:38:45] [system] [info] <30>Dec  1 09:08:45 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:38:52] [system] [info] <174>Dec  1 09:08:53 nginx: 192.168.56.1 - - [01/Dec/2026:09:08:53 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3761 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:38:52] [system] [info] <174>Dec  1 09:08:53 nginx: 192.168.56.1 - - [01/Dec/2026:09:08:53 +0000] "POST /widgets/widgets/disks.widget.php HTTP/2.0" 403 3757 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:38:53] [system] [info] <174>Dec  1 09:08:53 nginx: 192.168.56.1 - - [01/Dec/2026:09:08:53 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:38:59] [system] [info] <78>Dec  1 09:09:00 /usr/sbin/cron[31868]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:39:59] [ids-alert] [ALERT] <78>Dec  1 09:10:00 /usr/sbin/cron[42295]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 14:39:59] [system] [info] <78>Dec  1 09:10:00 /usr/sbin/cron[42670]: (root) CMD (/usr/libexec/atrun)
+[2026-12-01 14:39:59] [system] [info] <78>Dec  1 09:10:00 /usr/sbin/cron[42438]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:40:37] [system] [info] <30>Dec  1 09:10:37 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:40:59] [system] [info] <78>Dec  1 09:11:00 /usr/sbin/cron[55266]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:41:59] [system] [info] <78>Dec  1 09:12:00 /usr/sbin/cron[65768]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:42:33] [system] [info] <30>Dec  1 09:12:33 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:42:59] [system] [info] <78>Dec  1 09:13:00 /usr/sbin/cron[77651]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:43:53] [system] [info] <174>Dec  1 09:13:53 nginx: 192.168.56.1 - - [01/Dec/2026:09:13:53 +0000] "POST /getstats.php HTTP/2.0" 200 121 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:43:59] [system] [info] <78>Dec  1 09:14:00 /usr/sbin/cron[93749]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:44:23] [system] [info] <30>Dec  1 09:14:23 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:44:59] [ids-alert] [ALERT] <78>Dec  1 09:15:00 /usr/sbin/cron[4823]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 14:45:59] [system] [info] <78>Dec  1 09:16:00 /usr/sbin/cron[18048]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:46:30] [system] [info] <30>Dec  1 09:16:30 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:46:59] [system] [info] <78>Dec  1 09:17:00 /usr/sbin/cron[28998]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:47:59] [system] [info] <78>Dec  1 09:18:00 /usr/sbin/cron[40333]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:48:30] [system] [info] <30>Dec  1 09:18:31 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:48:52] [system] [info] <174>Dec  1 09:18:53 nginx: 192.168.56.1 - - [01/Dec/2026:09:18:53 +0000] "POST /getstats.php HTTP/2.0" 200 121 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:48:59] [system] [info] <78>Dec  1 09:19:00 /usr/sbin/cron[56319]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:49:59] [ids-alert] [ALERT] <78>Dec  1 09:20:00 /usr/sbin/cron[67560]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 14:50:40] [system] [info] <30>Dec  1 09:20:41 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:50:59] [system] [info] <78>Dec  1 09:21:00 /usr/sbin/cron[81155]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:51:59] [system] [info] <78>Dec  1 09:22:00 /usr/sbin/cron[91648]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:52:50] [system] [info] <30>Dec  1 09:22:51 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:52:59] [system] [info] <78>Dec  1 09:23:00 /usr/sbin/cron[3054]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:53:52] [system] [info] <174>Dec  1 09:23:53 nginx: 192.168.56.1 - - [01/Dec/2026:09:23:53 +0000] "POST /widgets/widgets/interfaces.widget.php HTTP/2.0" 403 3762 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:53:52] [system] [info] <174>Dec  1 09:23:53 nginx: 192.168.56.1 - - [01/Dec/2026:09:23:53 +0000] "POST /getstats.php HTTP/2.0" 200 122 "https://192.168.56.2/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+[2026-12-01 14:53:59] [system] [info] <78>Dec  1 09:24:00 /usr/sbin/cron[18855]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:54:39] [system] [info] <30>Dec  1 09:24:40 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:55:49] [ids-alert] [ALERT] <78>Dec  1 09:25:00 /usr/sbin/cron[28852]: (root) CMD (/usr/bin/nice -n20 /usr/local/bin/php-cgi -f /usr/local/pkg/suricata/suricata_check_cron_misc.inc)
+[2026-12-01 14:55:49] [system] [info] <78>Dec  1 09:25:00 /usr/sbin/cron[29281]: (root) CMD (/usr/libexec/atrun)
+[2026-12-01 14:56:40] [system] [info] <78>Dec  1 09:26:00 /usr/sbin/cron[41390]: (root) CMD (/usr/sbin/newsyslog)
+[2026-12-01 14:57:06] [system] [info] <30>Dec  1 09:26:30 dhcp6c[17479]: Sending Solicit
+[2026-12-01 14:57:30] [system] [info] <78>Dec  1 09:27:00 /usr/sbin/cron[51895]: (root) CMD (/usr/sbin/newsyslog)
