@@ -26,14 +26,15 @@ flowchart LR
 
 ## 📂 Quick Navigation
 
-| Deliverable | Description | Location |
+| Deliverable | Description | File |
 | :--- | :--- | :--- |
-| 📄 **Final Report** | 16-page technical & architecture report | [`Zero_Trust_Segmented_Enterprise_Network_Final_Report_v5.pdf`](./Zero_Trust_Segmented_Enterprise_Network_Final_Report_v5.pdf) |
-| 🎤 **Viva & Presentation Script** | Slide-by-slide walkthrough & Q&A prep | [`docs/05_Presentation_Viva_Script.md`](./docs/05_Presentation_Viva_Script.md) |
-| 🌐 **Interactive Presentation** | 12-step visual web presentation | [`vercel_presentation/index.html`](./vercel_presentation/index.html) |
-| 📊 **Live Dashboard App** | Real-time pfSense & Suricata telemetry | [`logging/syslog_dashboard.py`](./logging/syslog_dashboard.py) |
-| 📋 **Live Dashboard Snapshot** | Exported telemetry & IDS alert report | [`Live_Dashboard_Report.md`](./Live_Dashboard_Report.md) |
-| ⚙️ **Switch & Router Configs** | Cisco IOS hardening & VLAN configs | [`configs/`](./configs/) |
+| 📄 **Final Report (PDF)** | 16-page technical & architecture report | [`Zero_Trust_Segmented_Enterprise_Network_Final_Report_v5.pdf`](./Zero_Trust_Segmented_Enterprise_Network_Final_Report_v5.pdf) |
+| 📝 **Final Report (DOCX)** | Editable Word version of the final report | [`Zero_Trust_Segmented_Enterprise_Network_Final_Report_v5.docx`](./Zero_Trust_Segmented_Enterprise_Network_Final_Report_v5.docx) |
+| 🌐 **Interactive Presentation** | 12-step visual web presentation | [`index.html`](./index.html) |
+| 🛠️ **Packet Tracer Topology** | Cisco Packet Tracer network simulation file | [`Zero_trust.pkt`](./Zero_trust.pkt) |
+| 📊 **Live Dashboard Report** | Exported telemetry & Suricata IDS alert report | [`Live_Dashboard_Report.md`](./Live_Dashboard_Report.md) |
+| 📜 **Raw Syslog Telemetry** | Live pfSense & Suricata event log | [`pfsense_events.log`](./pfsense_events.log) |
+| 📸 **Lab Screenshots** | Evidence & verification screenshots | [`shots/`](./shots/) |
 
 ---
 
@@ -57,20 +58,14 @@ flowchart LR
 - **Default Deny Policy:** All inter-zone traffic (WAN → LAN, DMZ → LAN, LAN → DMZ) is blocked by default unless explicitly permitted.
 - **Controlled DMZ Access:** Only HTTP/HTTPS (`80/443`) is forwarded from WAN to the DMZ web server; ICMP (`ping`) and lateral movement from DMZ to LAN are blocked.
 - **Suricata IDS:** Inspects live traffic across interfaces and streams alerts to the central dashboard.
-- **Cisco IOS Hardening:** Configured in [`configs/sw-core-hardening.txt`](./configs/sw-core-hardening.txt) and [`configs/r1-core-mgmt-dmz.txt`](./configs/r1-core-mgmt-dmz.txt) with VLAN segmentation, port security, and management plane protection.
+- **Cisco IOS Hardening:** VLAN segmentation, port security, and management plane protection modeled in [`Zero_trust.pkt`](./Zero_trust.pkt).
 
 </details>
 
 <details>
 <summary><b>3. Live Syslog & Suricata Telemetry Dashboard</b></summary>
 
-The project includes a lightweight Python telemetry server that listens on **UDP `:5140`** for pfSense and Suricata logs and serves a live auto-refreshing web UI on **`http://127.0.0.1:8080`**.
-
-**Run locally:**
-```bash
-python logging/syslog_dashboard.py
-```
-Then open `http://127.0.0.1:8080` in your browser.
+The project streams pfSense and Suricata logs over **UDP `:5140`** into [`pfsense_events.log`](./pfsense_events.log), summarized in [`Live_Dashboard_Report.md`](./Live_Dashboard_Report.md).
 
 </details>
 
